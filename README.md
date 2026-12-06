@@ -48,7 +48,7 @@ The Gauzy API supports multiple authentication methods:
 ```bash
 # Clone the repository
 git clone https://github.com/ever-co/gauzy-sdk-python.git
-cd ever-gauzy-sdk-python
+cd gauzy-sdk-python
 
 # Install in development mode
 pip install -e ".[dev]"
