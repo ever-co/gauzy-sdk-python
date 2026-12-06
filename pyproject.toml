@@ -42,10 +42,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ever-co/ever-gauzy-sdk-python"
+Homepage = "https://github.com/ever-co/gauzy-sdk-python"
 Documentation = "https://docs.gauzy.co"
-Repository = "https://github.com/ever-co/ever-gauzy-sdk-python"
-Issues = "https://github.com/ever-co/ever-gauzy-sdk-python/issues"
+Repository = "https://github.com/ever-co/gauzy-sdk-python"
+Issues = "https://github.com/ever-co/gauzy-sdk-python/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
