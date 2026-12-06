@@ -47,7 +47,7 @@ The Gauzy API supports multiple authentication methods:
 
 ```bash
 # Clone the repository
-git clone https://github.com/ever-co/ever-gauzy-sdk-python.git
+git clone https://github.com/ever-co/gauzy-sdk-python.git
 cd ever-gauzy-sdk-python
 
 # Install in development mode
@@ -70,4 +70,4 @@ This SDK is licensed under the [MIT](LICENSE) license.
 
 - [Ever Gauzy](https://gauzy.co)
 - [API Documentation](https://docs.gauzy.co)
-- [GitHub](https://github.com/ever-co/ever-gauzy)
+- [GitHub](https://github.com/ever-co/gauzy)
